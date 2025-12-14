@@ -50,8 +50,8 @@ Unlike supervised learning (which requires labeled training data), this system:
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                        USER INTERFACE                            │
-│                    (React + Tailwind CSS)                        │
+│                        USER INTERFACE                           │
+│                    (React + Tailwind CSS)                       │
 │  ┌───────────┐  ┌───────────────┐  ┌─────────────────────────┐  │
 │  │  Upload   │  │ Visualizations│  │    Insights Panel       │  │
 │  │   CSV     │  │  (Charts)     │  │  (Recommendations)      │  │
@@ -59,26 +59,26 @@ Unlike supervised learning (which requires labeled training data), this system:
 └─────────────────────────────────────────────────────────────────┘
                               │
                               ▼ HTTP POST /api/analyze
-┌─────────────────────────────────────────────────────────────────┐
-│                        REST API LAYER                            │
-│                      (Flask Backend)                             │
+┌────────────────────────────────────────────────────────────────┐
+│                        REST API LAYER                          │
+│                      (Flask Backend)                           │
 │  ┌──────────────┐  ┌──────────────┐  ┌──────────────────────┐  │
 │  │ File Handler │  │ Validation   │  │  Response Builder    │  │
 │  └──────────────┘  └──────────────┘  └──────────────────────┘  │
-└─────────────────────────────────────────────────────────────────┘
+└────────────────────────────────────────────────────────────────┘
                               │
                               ▼
-┌─────────────────────────────────────────────────────────────────┐
-│                      ML ENGINE                                   │
-│              (Completely Decoupled)                              │
-│  ┌──────────────────────────────────────────────────────────┐   │
-│  │  1. Preprocessing → 2. Cluster Selection → 3. K-Means    │   │
-│  │        ↓                                        ↓        │   │
-│  │  StandardScaler    Elbow + Silhouette      Clustering    │   │
-│  │        ↓                                        ↓        │   │
-│  │  4. PCA → 5. Interpretation → 6. Insight Generation      │   │
-│  └──────────────────────────────────────────────────────────┘   │
-└─────────────────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────┐
+│                      ML ENGINE                                 │
+│              (Completely Decoupled)                            │
+│  ┌──────────────────────────────────────────────────────────┐  │
+│  │  1. Preprocessing → 2. Cluster Selection → 3. K-Means    │  │
+│  │        ↓                                        ↓        │  │
+│  │  StandardScaler    Elbow + Silhouette      Clustering    │  │
+│  │        ↓                                        ↓        │  │
+│  │  4. PCA → 5. Interpretation → 6. Insight Generation      │  │
+│  └──────────────────────────────────────────────────────────┘  │
+└────────────────────────────────────────────────────────────────┘
 ```
 
 ### Technology Stack
